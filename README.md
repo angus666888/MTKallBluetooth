@@ -1,0 +1,2 @@
+# MTKallBluetooth
+基于MT7922Bluetooth拓展的MTK全系列蓝牙黑苹果解决方案
